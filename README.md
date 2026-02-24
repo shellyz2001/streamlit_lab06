@@ -20,3 +20,7 @@ streamlit run app.py
 - Streamlit deployed link
 - GitHub repo link
 - Short README describing audience + tasks
+
+## Links
+- **Deployed app:** https://applab06-xkvnwysnktxijlu5kktzy9.streamlit.app/
+- **GitHub repo:** https://github.com/shellyz2001/streamlit_lab06
